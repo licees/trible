@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "197907565133",
+    "firebase_url": "https://blerssi-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "blerssi",
+    "storage_bucket": "blerssi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197907565133:android:e850f769604269c3f3ea04",
+        "android_client_info": {
+          "package_name": "com.example.rssi_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ0oCCFLQlBWPnwMxhozCFcE0l7K0rrLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197907565133:android:b15f42f57be463aff3ea04",
+        "android_client_info": {
+          "package_name": "com.example.rssi_tracker_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ0oCCFLQlBWPnwMxhozCFcE0l7K0rrLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

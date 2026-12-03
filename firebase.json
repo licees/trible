@@ -1,0 +1,24 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "blerssi",
+          "appId": "1:197907565133:android:b15f42f57be463aff3ea04",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "blerssi",
+          "configurations": {
+            "android": "1:197907565133:android:b15f42f57be463aff3ea04"
+          }
+        }
+      }
+    }
+  }
+}
